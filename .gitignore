@@ -1,0 +1,8 @@
+**/.env.local
+**/.env.*.local
+**/node_modules/
+**/dist/
+citypulse-api/vendor/
+citypulse-api/var/
+citypulse-api/config/jwt/
+citypulse-api/public/uploads/
